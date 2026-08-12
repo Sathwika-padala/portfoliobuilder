@@ -1,0 +1,16 @@
+=== HOW TO RUN PORTFORGE ===
+
+TERMINAL 1 — Start MongoDB (if not running as service):
+  mongod
+
+TERMINAL 2 — Start Backend:
+  cd server
+  npm install
+  npm run dev
+  ✅ Should see: Server on http://localhost:5000
+
+TERMINAL 3 — Start Frontend:
+  cd client
+  npm install
+  npm start
+  ✅ Browser opens at http://localhost:3000
